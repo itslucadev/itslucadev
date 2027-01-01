@@ -4,6 +4,19 @@
 
 **[Website](https://lucabecker.dev)**　 ·　 [LinkedIn](https://www.linkedin.com/in/luca-becker-10a736231/)　 ·　 [X](https://x.com/itslucadev)
 
+## Gallium
+
+**Talk to your Mac. It listens, looks, acts and answers.** An open-source voice agent for macOS with its own pointer. It asks before anything that is hard to undo.
+
+<a href="https://github.com/itslucadev/gallium"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/gallium-demo.png">
+  <img alt="Someone asks for a shopping note. Gallium opens Notes and types it. Asked to delete the note, Gallium asks first and keeps it when told no." src="assets/gallium-demo.webp">
+</picture></a>
+
+<sub>Demo animation made with the app's own orb, pointer and texts. In early development.</sub>
+
+[Source](https://github.com/itslucadev/gallium)　 ·　 [Build it](https://github.com/itslucadev/gallium/blob/main/docs/first-run.md)　 ·　 [Plan](https://github.com/itslucadev/gallium/blob/main/docs/plans/v0.1.md)
+
 ## Dashflow
 
 **Launcher, window switcher and clipboard for the Mac.** Copy a receipt, search for "lemonade" later, and Dashflow finds it by the text inside the picture.
@@ -19,20 +32,16 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/itslucadev/gallium"><img alt="Gallium: Talk to your Mac" src="assets/gallium.webp"></a>
-<p><b><a href="https://github.com/itslucadev/gallium">Gallium</a></b><br>Open-source voice agent for macOS. It sees the screen, clicks and types for you, and answers out loud. In early development.</p>
-</td>
-<td width="50%" valign="top">
 <a href="https://minimafinance.app"><img alt="MinimaFinance: Track your money simply" src="assets/minimafinance.webp"></a>
 <p><b><a href="https://minimafinance.app">MinimaFinance</a></b><br>Log an expense in a few taps and see where the money goes. On the <a href="https://apps.apple.com/app/id6444333768">App Store</a>.</p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://speedread.lucabecker.dev"><img alt="Speed Read: One word at a time" src="assets/speed-read.webp"></a>
 <p><b><a href="https://speedread.lucabecker.dev">Speed Read</a></b><br>iPhone reader that shows your EPUBs one word at a time, synced with BookOrbit. <a href="https://github.com/itslucadev/speed-read">Source</a>.</p>
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 <a href="https://bv-q-club.de"><img alt="Homepage of the pool billiard club BV Q-Club Fürth" src="assets/bv-q-club.webp"></a>
 <p><b><a href="https://bv-q-club.de">BV Q-Club Fürth</a></b><br>Website and CMS for a pool billiard club. Tournament results sync in from Cuescore.</p>
 </td>
