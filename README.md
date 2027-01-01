@@ -9,7 +9,7 @@
 **Talk to your Mac. It listens, looks, acts and answers.** An open-source voice agent for macOS with its own pointer. It asks before anything that is hard to undo.
 
 <a href="https://github.com/itslucadev/gallium"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/gallium-demo.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/itslucadev/itslucadev/main/assets/gallium-demo.png">
   <img alt="Someone asks for a shopping note. Gallium opens Notes and types it. Asked to delete the note, Gallium asks first and keeps it when told no." src="assets/gallium-demo.webp">
 </picture></a>
 
